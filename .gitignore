@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+net-analyzer-venv/
+.venv/
+venv/
+pcaps/live_*.pcap
+outputs/*
+!outputs/.gitkeep
+archive/
+.DS_Store
